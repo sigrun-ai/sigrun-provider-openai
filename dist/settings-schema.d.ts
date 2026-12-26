@@ -10,6 +10,27 @@
  * requires a restart. No credentials live in this schema (the OpenAI key
  * is the Providers-page/auth.json `openai` entry, not a settings field).
  */
+export declare const live: {
+    readonly "x-sigrun-apply": "live";
+};
+/**
+ * The `x-sigrun-*` keywords are sigrun's own settings contract: the settings
+ * form reads them, and pi-schema's `Annotations` type names none of them.
+ * Merging them into that interface widens what every builder accepts, so the
+ * schema below reads exactly as its JSON does — no cast, and `Static<...>`
+ * keeps describing the settings object.
+ */
+declare module "@earendil-works/pi-schema" {
+    interface Annotations<T = unknown> {
+        "x-sigrun-apply"?: "live" | "restart";
+        "x-sigrun-summary"?: readonly string[];
+        "x-sigrun-key"?: string;
+        "x-sigrun-env"?: string;
+        "x-sigrun-overridable"?: boolean;
+        "x-sigrun-model"?: string;
+        "x-sigrun-inherit"?: boolean;
+    }
+}
 export declare const OPENAI_SETTINGS_JSON_SCHEMA: {
     readonly type: "object";
     readonly properties: {

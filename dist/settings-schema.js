@@ -10,7 +10,7 @@
  * requires a restart. No credentials live in this schema (the OpenAI key
  * is the Providers-page/auth.json `openai` entry, not a settings field).
  */
-const live = { "x-sigrun-apply": "live" };
+export const live = { "x-sigrun-apply": "live" };
 const onOff = (title, description) => ({
     type: "boolean",
     default: true,

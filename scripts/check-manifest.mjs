@@ -64,8 +64,7 @@ check(typeof manifest.homepage === "string", "package.json: homepage absent");
 /** Every host module a sigrun extension/provider imports must be a peer.
  * Peers accept any host version; development pins the 1.12.0 family exactly,
  * keeping one type-compatible copy of pi-ai/pi-durable.
- * typebox is pi-ai's own exact dependency (1.3.27) — the
- * host-linked single copy extensions see. */
+ */
 const HOST_MODULE_PINS = {
 	"@earendil-works/pi-durable": "*",
 	"@earendil-works/pi-ai": "*",
@@ -79,6 +78,7 @@ const DEV_PIN_OVERRIDES = {
 	"@earendil-works/pi-ai": "1.12.0",
 	"@earendil-works/pi-codemode": "1.12.0",
 	"@earendil-works/pi-durable": "1.12.0",
+	"@earendil-works/pi-schema": "1.12.0",
 };
 /**
  * `@sigrun/sigrun` is the host the declared-settings contract comes from:
