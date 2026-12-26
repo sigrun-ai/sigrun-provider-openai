@@ -1,6 +1,6 @@
 {
 	"name": "@sigrun/provider-openai",
-	"version": "0.3.0",
+	"version": "0.3.1",
 	"description": "Sigrun provider plugin: OpenAI chat, decisions, and embeddings",
 	"type": "module",
 	"engines": {
@@ -30,8 +30,8 @@
 		"@earendil-works/pi-durable": "1.12.0",
 		"@sigrun/sigrun": "file:../sigrun",
 		"@types/node": "^26.6.4",
-		"typescript": "^7.0.2",
-		"vitest": "^5.0.3"
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	},
 	"license": "MIT",
 	"repository": {
